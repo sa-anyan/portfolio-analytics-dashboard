@@ -146,6 +146,9 @@ div.stButton > button[kind="primary"] {
     color: #071421 !important;
     box-shadow: 0 9px 22px rgba(215,183,104,.13);
 }
+div.stButton > button[kind="primary"] p {
+    color: #071421 !important;
+}
 div.stButton > button[kind="primary"]:hover {
     transform: translateY(-1px);
     border-color: var(--pa-gold-soft) !important;
@@ -392,6 +395,68 @@ div[data-testid="stExpander"]:hover {
     .pa-hero { padding: 1.25rem; }
     .pa-section-header { padding: 14px 16px; }
 }
+
+/* HOW-TO GUIDE: launcher card + right-hand drawer (st.dialog restyled) */
+.st-key-pa_guide_launcher {
+    background: linear-gradient(135deg, rgba(17,43,66,.72), rgba(8,23,37,.86));
+    border: 1px solid rgba(215,183,104,.24);
+    border-radius: 16px;
+    padding: .7rem 1rem .7rem 1.05rem;
+    margin: .1rem 0 1.1rem;
+}
+.pa-guide-launcher { display: flex; align-items: center; gap: .85rem; }
+.pa-guide-icon {
+    flex: 0 0 auto;
+    width: 2.1rem; height: 2.1rem;
+    display: inline-flex; align-items: center; justify-content: center;
+    border-radius: 50%;
+    background: rgba(215,183,104,.14);
+    border: 1px solid rgba(215,183,104,.45);
+    color: var(--pa-gold);
+    font-weight: 800;
+}
+.pa-guide-title { color: var(--pa-text); font-weight: 700; font-size: .95rem; }
+.pa-guide-sub { color: var(--pa-muted); font-size: .82rem; margin-top: .1rem; }
+div[data-testid="stDialog"] {
+    justify-content: flex-end !important;
+    align-items: stretch !important;
+    padding: 0 !important;
+    backdrop-filter: blur(2px);
+    background: rgba(3,9,17,.55) !important;
+}
+div[data-testid="stDialog"] > div {
+    width: min(640px, 100vw) !important;
+    max-width: min(640px, 100vw) !important;
+    height: 100vh !important;
+    max-height: 100vh !important;
+    margin: 0 !important;
+    border-radius: 18px 0 0 18px !important;
+    border: none !important;
+    border-left: 1px solid rgba(215,183,104,.28) !important;
+    background: linear-gradient(180deg, #0B1D2F 0%, #06111F 100%) !important;
+    box-shadow: -24px 0 60px rgba(0,0,0,.45) !important;
+    overflow-y: auto !important;
+    animation: pa-drawer-in .28s ease-out;
+}
+div[data-testid="stDialog"] section[role="dialog"] {
+    width: 100% !important;
+    max-width: none !important;
+}
+@keyframes pa-drawer-in {
+    from { transform: translateX(100%); opacity: .4; }
+    to { transform: translateX(0); opacity: 1; }
+}
+div[data-testid="stDialog"] h2 p { color: var(--pa-text); font-size: 1.35rem !important; font-weight: 760; letter-spacing: -.02em; }
+.st-key-pa_guide_intro {
+    border-left: 3px solid var(--pa-gold);
+    background: rgba(215,183,104,.06);
+    border-radius: 0 12px 12px 0;
+    padding: .7rem .95rem .8rem;
+}
+.st-key-pa_guide_intro p { color: #C9D5E2; font-size: .9rem; margin: 0; }
+div[data-testid="stDialog"] h3 { font-size: 1.02rem !important; color: var(--pa-gold-soft) !important; padding-top: .6rem !important; }
+div[data-testid="stDialog"] li, div[data-testid="stDialog"] td, div[data-testid="stDialog"] p { font-size: .9rem; }
+div[data-testid="stDialog"] table { font-size: .86rem; }
 </style>
 """
 
