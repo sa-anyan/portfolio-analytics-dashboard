@@ -42,6 +42,7 @@ from portfolio_analytics.ui.consolidation import render_ingestion
 from portfolio_analytics.diagnostics.trust import diagnose_trust, TrustPolicy, finite, risk_values_for_display
 from portfolio_analytics.ui.insights import fallback_insights
 from portfolio_analytics.ui.styles import APP_CSS, HERO_HTML
+from portfolio_analytics.ui.guide import render_guide_launcher
 from portfolio_analytics.ui.chart_guard import render_chart
 from portfolio_analytics.ui.visuals import (
     correlation_heatmap,
@@ -67,6 +68,7 @@ if st.session_state.get('workspace') == 'Deep Analytics':
 else:
     st.markdown(HERO_HTML, unsafe_allow_html=True)
 st.caption("Session-only workspace: accepted portfolios, upload reviews, ETF data and chat may be lost on refresh, expiry or restart. They are not saved for recovery. Remove uploads before leaving a shared computer; reset is not a secure-erasure guarantee.")
+render_guide_launcher()
 
 
 #______________________________________________________________________________

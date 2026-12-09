@@ -2,6 +2,8 @@
 
 A clean rebuild of the portfolio analytics dashboard around one deterministic portfolio state and an AI Copilot connected to every analytical stage.
 
+**New to the app?** Read the [User Guide](docs/USER_GUIDE.md) (also available in the app under **Click to learn how to use**). Live demo: [samuel-anyan-p-analytics.streamlit.app](https://samuel-anyan-p-analytics.streamlit.app/).
+
 ## What it does
 
 - CSV/XLSX portfolio upload
